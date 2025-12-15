@@ -6,15 +6,15 @@
 
 ## Type Name and save
 
-##select the saved session name and click on open
+## select the saved session name and click on open
 
 # Login screen will aapper:
 
 <img width="977" height="571" alt="image" src="https://github.com/user-attachments/assets/da937c0a-9753-41e3-aad5-b94ae879d02b" />
 
-##Type UserId: First name
+## Type UserId: First name
 
-##Tpye Password: Public@321
+## Tpye Password: Public@321
 
 ##after successful login '$' will appear 
 
