@@ -1,3 +1,5 @@
+# Download the PuTTY Application : https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe
+
 # Step 1: Open PuTTY Application
 
 <img width="673" height="673" alt="image" src="https://github.com/user-attachments/assets/60f0f9a9-62e1-4aa7-a756-d1e769227464" />
