@@ -42,8 +42,7 @@ ls -l
 <img width="949" height="564" alt="image" src="https://github.com/user-attachments/assets/68d6e4b7-38d0-4525-ad93-2926bc3ff72b" />
 
 
-# 14. Combine the content of part1.txt and part2.txt into a new file named final.txt.
-?
+# 14. Combine the content of part1.txt and part2.txt into a new file named final.txt: 
 
 # 15. Count the number of lines, words, and characters in a file named /var/log: wc /var/log
 <img width="968" height="189" alt="image" src="https://github.com/user-attachments/assets/5f4548d5-9d02-4870-877f-34d3d053536d" />
